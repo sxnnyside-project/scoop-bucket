@@ -11,7 +11,7 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
-- Manifest for `animoria` (v2.3.3) — unused and duplicate visual asset discovery suite
+- Manifest for `animoria` (v2.4.0) — unused and duplicate visual asset discovery suite
 - Manifest for `debuggatha` (v0.3.0) — repo-aware code reviewer for AI coding agents
 - Manifest for `obfusku` (v1.1.0) — Obfusku programming language CLI and runtime
 - Manifest for `obfusku-lsp` (v1.1.0) — standalone Language Server Protocol server for Obfusku

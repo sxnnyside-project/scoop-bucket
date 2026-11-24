@@ -109,7 +109,7 @@ scoop update *
 
 | Tool | Version | Description | Homepage | Upstream Repository |
 |---|---|---|---|---|
-| `animoria` | `2.3.3` | Find unused and duplicate visual assets | [animoria](https://extensions.sxnnysideproject.com/en/animoria/) | [sxnnyside-project/animoria](https://github.com/sxnnyside-project/animoria) |
+| `animoria` | `2.4.0` | Find unused and duplicate visual assets | [animoria](https://extensions.sxnnysideproject.com/en/animoria/) | [sxnnyside-project/animoria](https://github.com/sxnnyside-project/animoria) |
 | `debuggatha` | `0.3.0` | Repo-aware code reviewer for AI coding agents | [debuggatha](https://extensions.sxnnysideproject.com/en/debuggatha/) | [sxnnyside-project/debuggatha](https://github.com/sxnnyside-project/debuggatha) |
 | `obfusku` | `1.1.0` | Symbolic Primacy, Strict Hindley-Milner Language | [obfusku](https://extensions.sxnnysideproject.com/en/obfusku/) | [core-red-project/obfusku](https://github.com/core-red-project/obfusku) |
 | `obfusku-lsp` | `1.1.0` | Language Server Protocol server for Obfusku | [obfusku-lsp](https://extensions.sxnnysideproject.com/en/obfusku/) | [core-red-project/obfusku](https://github.com/core-red-project/obfusku) |
