@@ -1,0 +1,28 @@
+{
+    "version": "2.3.3",
+    "description": "Find unused and duplicate visual assets in app and game projects",
+    "homepage": "https://extensions.sxnnysideproject.com/en/animoria/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sxnnyside-project/animoria/releases/download/v2.3.3/animoria-2.3.3-win32-x64.vsix",
+            "hash": "34d0aa7573b6b9ea1003dca833d5b5cde9f4bedd893ac3ad97ec564bba6b0ac2"
+        }
+    },
+    "bin": [
+        [
+            "extension/bin/animoria.exe",
+            "animoria"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/sxnnyside-project/animoria"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sxnnyside-project/animoria/releases/download/v$version/animoria-$version-win32-x64.vsix"
+            }
+        }
+    }
+}

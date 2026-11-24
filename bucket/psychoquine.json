@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "description": "Meta-programming engine that generates quines across 18 languages",
+    "homepage": "https://extensions.sxnnysideproject.com/en/psychoquine/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/core-red-project/psychoquine-cli/releases/download/v0.2.0/psychoquine-windows-amd64.zip",
+            "hash": "ac8455edc7b2b1c762f70b9b50ea192fcf0d5bf42d23f559bfc5c2625867ebcc"
+        }
+    },
+    "bin": "psychoquine.exe",
+    "checkver": {
+        "github": "https://github.com/core-red-project/psychoquine-cli"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/core-red-project/psychoquine-cli/releases/download/v$version/psychoquine-windows-amd64.zip"
+            }
+        }
+    }
+}

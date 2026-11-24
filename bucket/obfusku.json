@@ -1,0 +1,28 @@
+{
+    "version": "1.1.0",
+    "description": "Symbolic Primacy, Strict Hindley-Milner, Tail-Call-Optimized Language CLI",
+    "homepage": "https://extensions.sxnnysideproject.com/en/obfusku/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/core-red-project/obfusku/releases/download/v1.1.0/obfusku-windows-x86_64.exe",
+            "hash": "936a9dc93a4cfca0bfa7e2d710d15eb4d923f09b06da52fb7ed7679fd1ce8b6c"
+        }
+    },
+    "bin": [
+        [
+            "obfusku-windows-x86_64.exe",
+            "obfusku"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/core-red-project/obfusku"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/core-red-project/obfusku/releases/download/v$version/obfusku-windows-x86_64.exe"
+            }
+        }
+    }
+}

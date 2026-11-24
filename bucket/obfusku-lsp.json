@@ -1,0 +1,28 @@
+{
+    "version": "1.1.0",
+    "description": "Language Server Protocol server for the Obfusku programming language",
+    "homepage": "https://extensions.sxnnysideproject.com/en/obfusku/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/core-red-project/obfusku/releases/download/v1.1.0/obfusku-lsp-windows-x86_64.exe",
+            "hash": "4e66a29f4c8c5eaf524c03d57bfa0a39801a65a8fadd8338601b946ab8868fd4"
+        }
+    },
+    "bin": [
+        [
+            "obfusku-lsp-windows-x86_64.exe",
+            "obfusku-lsp"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/core-red-project/obfusku"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/core-red-project/obfusku/releases/download/v$version/obfusku-lsp-windows-x86_64.exe"
+            }
+        }
+    }
+}

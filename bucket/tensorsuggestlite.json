@@ -1,0 +1,28 @@
+{
+    "version": "2.1.0",
+    "description": "Configuration-driven text classification models with TFLite export",
+    "homepage": "https://extensions.sxnnysideproject.com/en/tensorsuggestlite/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/core-red-project/tensorsuggestlite/releases/download/v2.1.0/tensorsuggestlite-cli-2.1.0-x86_64-pc-windows-msvc.zip",
+            "hash": "ee1dbfe3b88ecf8fff9016c2ef105057814018a4f7c21bcc2bb3da27bc007aea"
+        }
+    },
+    "bin": [
+        [
+            "tensorsuggestlite-cli.exe",
+            "tensorsuggestlite"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/core-red-project/tensorsuggestlite"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/core-red-project/tensorsuggestlite/releases/download/v$version/tensorsuggestlite-cli-$version-x86_64-pc-windows-msvc.zip"
+            }
+        }
+    }
+}

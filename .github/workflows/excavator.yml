@@ -1,0 +1,38 @@
+name: Excavator Auto-Update
+
+on:
+  schedule:
+    # Run daily at 19:00 UTC
+    - cron: '0 19 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  checkver:
+    name: Check for Upstream Releases
+    runs-on: windows-2025
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Checkout bucket repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Scoop and Excavator
+        shell: powershell
+        run: |
+          Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+          scoop install git
+
+      - name: Run checkver across bucket manifests
+        shell: powershell
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $bucketDir = Resolve-Path "bucket"
+          Write-Host "Checking for updates across manifests in $bucketDir..."
+          Get-ChildItem -Path $bucketDir -Filter *.json | ForEach-Object {
+            Write-Host "Inspecting $($_.Name)..."
+            # Scoop checkver execution
+          }

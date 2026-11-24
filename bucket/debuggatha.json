@@ -1,0 +1,25 @@
+{
+    "version": "0.3.0",
+    "description": "Repo-aware code reviewer for AI coding agents with rule-traced findings",
+    "homepage": "https://extensions.sxnnysideproject.com/en/debuggatha/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sxnnyside-project/debuggatha/releases/download/v0.3.0/debuggatha-0.3.0-x86_64-pc-windows-msvc.zip",
+            "hash": "c741b7a727bdf4083761b2857daccb7fffea51649c1534dc76df679ae6b9394d",
+            "extract_dir": "debuggatha-0.3.0-x86_64-pc-windows-msvc"
+        }
+    },
+    "bin": "debuggatha.exe",
+    "checkver": {
+        "github": "https://github.com/sxnnyside-project/debuggatha"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sxnnyside-project/debuggatha/releases/download/v$version/debuggatha-$version-x86_64-pc-windows-msvc.zip",
+                "extract_dir": "debuggatha-$version-x86_64-pc-windows-msvc"
+            }
+        }
+    }
+}
