@@ -39,6 +39,7 @@ Each tool lives in its own repository with its own release cycle; this bucket is
 - **obfusku**: Symbolic Primacy, Strict Hindley-Milner, Tail-Call-Optimized Language runtime and CLI.
 - **obfusku-lsp**: Standalone Language Server Protocol (LSP) server for Obfusku editor integrations.
 - **psychoquine**: Meta-programming engine that generates quines across 18 languages.
+- **somnia**: Zero-allocation C++20 procedural audio engine streaming ambient melodies to microcontrollers and terminals.
 - **tensorsuggestlite**: Configuration-driven text classification models with TensorFlow/Keras and TFLite export.
 
 ## Installation
@@ -78,6 +79,9 @@ scoop install animoria
 # Install PsychoQuine
 scoop install psychoquine
 
+# Install Somnia procedural audio engine
+scoop install somnia
+
 # Install TensorSuggestLite
 scoop install tensorsuggestlite
 ```
@@ -114,6 +118,7 @@ scoop update *
 | `obfusku` | `1.1.0` | Symbolic Primacy, Strict Hindley-Milner Language | [obfusku](https://extensions.sxnnysideproject.com/en/obfusku/) | [core-red-project/obfusku](https://github.com/core-red-project/obfusku) |
 | `obfusku-lsp` | `1.1.0` | Language Server Protocol server for Obfusku | [obfusku-lsp](https://extensions.sxnnysideproject.com/en/obfusku/) | [core-red-project/obfusku](https://github.com/core-red-project/obfusku) |
 | `psychoquine` | `0.2.0` | Meta-programming quine generator | [psychoquine](https://extensions.sxnnysideproject.com/en/psychoquine/) | [core-red-project/psychoquine-cli](https://github.com/core-red-project/psychoquine-cli) |
+| `somnia` | `0.6.0` | Zero-allocation C++20 procedural audio engine | [somnia](https://www.sxnnysideproject.com/en/realms/core-red-project/#somnia) | [core-red-project/somnia](https://github.com/core-red-project/somnia) |
 | `tensorsuggestlite` | `2.1.0` | Configuration-driven text classification with TFLite export | [tensorsuggestlite](https://extensions.sxnnysideproject.com/en/tensorsuggestlite/) | [core-red-project/tensorsuggestlite](https://github.com/core-red-project/tensorsuggestlite) |
 
 ## Architecture
@@ -126,6 +131,7 @@ scoop-bucket/
 │   ├── obfusku.json
 │   ├── obfusku-lsp.json
 │   ├── psychoquine.json
+│   ├── somnia.json
 │   └── tensorsuggestlite.json
 ├── scripts/           # Validation and test scripts
 │   └── test-manifests.py

@@ -23,7 +23,7 @@ monolithic — bucket/ contains JSON manifests distributing prebuilt Windows bin
 ## Conventions
 - Source of truth: manifests point to official releases of upstream repositories (`github.com/sxnnyside-project` and `github.com/core-red-project`).
 - Every manifest requires `version`, `description`, `homepage`, `license`, `architecture.64bit.url`, `architecture.64bit.hash`, `bin`, `checkver`, and `autoupdate`.
-- Manifest filenames are clean kebab-case matching application name without redundant `-cli` suffixes (`animoria.json`, `debuggatha.json`, `obfusku.json`, `obfusku-lsp.json`, `psychoquine.json`, `tensorsuggestlite.json`).
+- Manifest filenames are clean kebab-case matching application name without redundant `-cli` suffixes (`animoria.json`, `debuggatha.json`, `obfusku.json`, `obfusku-lsp.json`, `psychoquine.json`, `somnia.json`, `tensorsuggestlite.json`).
 - Manifest JSON files use 4-space indentation and sorted fields standard in Scoop buckets.
 - Never edit `url`/`hash` manually for routine release bumps; use the Excavator / autoupdate workflow.
 

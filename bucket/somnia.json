@@ -1,0 +1,28 @@
+{
+    "version": "0.6.0",
+    "description": "Zero-allocation C++20 procedural audio engine streaming ambient melodies to microcontrollers and terminals",
+    "homepage": "https://www.sxnnysideproject.com/en/realms/core-red-project/#somnia",
+    "license": "MPL-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/core-red-project/somnia/releases/download/v0.6.0/somnia-cli-x86_64-pc-windows-msvc.exe",
+            "hash": "68a85b9a807935d35c894dd966cfcdbc09f92492f69545861546de960409b89c"
+        }
+    },
+    "bin": [
+        [
+            "somnia-cli-x86_64-pc-windows-msvc.exe",
+            "somnia"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/core-red-project/somnia"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/core-red-project/somnia/releases/download/v$version/somnia-cli-x86_64-pc-windows-msvc.exe"
+            }
+        }
+    }
+}
